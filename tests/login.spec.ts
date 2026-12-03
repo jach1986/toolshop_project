@@ -8,5 +8,5 @@ test('TC-001 - Registered user logs in with valid credentials', async ({ page, n
     await loginTest.getLoginPage(urlLogin);
     await expect(loginTest.loginHeading).toBeVisible(); 
     await loginTest.login(newUser.email, newUser.password);
-    await expect(page).toHaveURL('https://practicesoftwaretesting.com/account');            
+    await expect(page).toHaveURL(/\/account$/);            
 });

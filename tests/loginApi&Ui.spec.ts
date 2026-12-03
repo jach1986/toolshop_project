@@ -14,7 +14,7 @@ users.forEach((user, index) => {
             await loginPage.getLoginPage(urlLogin);
             await changeLang.changeLanguage('EN');
             await loginPage.login(newUser.email, newUser.password);
-            await expect(page).toHaveURL('https://practicesoftwaretesting.com/account');
+            await expect(page).toHaveURL(/\/account$/);
         });
     });
 });

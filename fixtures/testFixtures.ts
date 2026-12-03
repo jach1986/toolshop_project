@@ -1,6 +1,7 @@
 import { randomBytes } from 'crypto';
 import { test as base, expect } from '@playwright/test';
 import { ChangeLang } from '../pages/ChangeLang';
+import { API_URL } from '../utils/env';
 
 type UserName = { firstName: string; lastName: string };
 type NewUser = { email: string, password: string };
@@ -26,20 +27,20 @@ export const test = base.extend<TestFixtures>({
         await use(changeLang);
     },
 
-    apiToken: async ({ request }, use) => {
-        const response = await request.post('/users/login', {
+    apiToken: async ({ request, apiURL }, use) => {
+        const response = await request.post(`${apiURL}/users/login`, {
             data: {
                 email: process.env.TOOLSHOP_API_USER,
                 password: process.env.TOOLSHOP_API_PASS,
             },
         });
-        expect(response.ok()).toBeTruthy();
+        expect(response.status()).toBe(200);
         const { access_token }  = await response.json();
         await use(access_token);
     },
     
     // Options: default values that a test can replace with test.use()
-    apiURL: ['https://api.practicesoftwaretesting.com', { option: true }],
+    apiURL: [API_URL, { option: true }],
     userName: [{ firstName: 'Vito', lastName: 'Corleone' }, { option: true }],
 
     newUser: async ({ request, uniqueEmail, apiURL, userName }, use ) => {
@@ -57,7 +58,7 @@ export const test = base.extend<TestFixtures>({
         });
         expect(response.status(), await response.text()).toBe(201);
 
-        await use(user);
+        await use(user); // returns a created user
 
     },    
 });

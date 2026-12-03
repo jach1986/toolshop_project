@@ -23,11 +23,15 @@ This project is growing. Items marked *(planned)* do not exist yet but are expec
 - PROJECT_LOG.md → project status, today's decisions, lessons learned and review log (imported below)
 - .claude/resources/outputs/decisionLogs.md → cumulative archive of past decisions (not imported; read only when history is needed)
 
+- pages/ → Page Objects, one class per page, named `<Name>Page.ts`
+- utils/ → helpers (`env.ts` holds environment addresses)
+- data/ → test data in JSON
+- tests/api/ → API specs
+- codeReviewFeedback/ → code review reports
+- .env.example → environment variable names, no values
+
 **Planned**
-- pages/ → Page Objects, one class per page, named `<Name>Page.ts` *(planned)*
-- utils/ and data/ → helpers and test data *(planned)*
 - tests/setup/ → setup project that saves `storageState` *(planned)*
-- .env.example → environment variable names, no values *(planned)*
 
 **Keeping this section current:** when you create a new folder or a new type of file, add it here in the same change. Skills read this section to know what exists. If it is outdated, tell me.
 

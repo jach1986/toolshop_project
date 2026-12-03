@@ -7,6 +7,7 @@ import { defineConfig, devices } from '@playwright/test';
 import dotenv from 'dotenv';
 import path from 'path';
 dotenv.config({ path: path.resolve(__dirname, '.env') });
+import { API_URL } from './utils/env';
 
 const slowMoValue = process.env.CI ? 0 : 1000;
 
@@ -32,6 +33,7 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'retain-on-failure',
+    screenshot: 'only-on-failure',
   },
 
   /* Configure projects for major browsers */
@@ -40,7 +42,7 @@ export default defineConfig({
       name: 'api',
       testMatch: '**/api.spec.ts',
       use: {
-        baseURL: 'https://api.practicesoftwaretesting.com'        
+        baseURL: API_URL
       }
     },
     {
