@@ -16,6 +16,8 @@ test('TC-001: New user can register and then log in', async ({ page, uniqueEmail
         await changeLang.changeLanguage(languageRegisterPage);
         await expect(registerNewUser.pageTitle).toBeVisible();
         await registerNewUser.newUserRegister(uniqueEmail, countryTest);
+        await expect(registerNewUser.street).not.toHaveValue('');
+        await registerNewUser.submitRegister();
         await expect(page).toHaveURL(urlLogin);
     });
 

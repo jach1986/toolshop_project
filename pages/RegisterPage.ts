@@ -19,6 +19,7 @@ export class RegisterPage {
     readonly countrySelect: Locator;
     readonly postalCode: Locator;
     readonly houseNum: Locator;
+    readonly street: Locator;
     readonly phone: Locator;
     readonly email: Locator;
     readonly password: Locator;
@@ -34,6 +35,7 @@ export class RegisterPage {
         this.countrySelect = page.getByRole('combobox', { name: 'Country', exact: true })//.selectOption({ label: FormCountry });
         this.postalCode = page.getByRole('textbox', { name: 'Postal code' });
         this.houseNum = page.getByRole('textbox', { name: 'House number' });
+        this.street = page.getByRole('textbox', { name: 'Street' });
         this.phone = page.getByRole('textbox', { name: 'Phone', exact: true });
         this.email = page.getByRole('textbox', { name: 'Email address' });
         this.password = page.getByRole('textbox', { name: 'Password', exact: true });
@@ -56,6 +58,10 @@ export class RegisterPage {
         await this.phone.fill(formPhone);
         await this.email.fill(email);
         await this.password.fill(formPassword);
+        //await this.submit.click();
+    }
+
+    async submitRegister(){
         await this.submit.click();
     }
 
