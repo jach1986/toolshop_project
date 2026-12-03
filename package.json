@@ -18,6 +18,7 @@
   "homepage": "https://github.com/jach1986/toolshop_project#readme",
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10"
   }
 }
