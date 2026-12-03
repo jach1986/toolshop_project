@@ -1,0 +1,90 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e17]:
+      - generic [ref=e18]:
+        - link "Practicar Pruebas de Software - Toolshop" [ref=e19] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e38]:
+          - menubar "Main menu" [ref=e39]:
+            - menuitem [ref=e40]:
+              - link "Inicio" [ref=e41] [cursor=pointer]:
+                - /url: /
+            - menuitem [ref=e42]:
+              - button "Categorías" [ref=e43] [cursor=pointer]
+            - menuitem [ref=e44]:
+              - link "Contacto" [ref=e45] [cursor=pointer]:
+                - /url: /contact
+            - menuitem [ref=e46]:
+              - link "Iniciar sesión" [ref=e47] [cursor=pointer]:
+                - /url: /auth/login
+          - button "Select language" [ref=e49] [cursor=pointer]: ES
+  - generic [ref=e57]:
+    - heading "Iniciar sesión" [level=3] [ref=e58]
+    - button "Sign in with Google" [ref=e60] [cursor=pointer]
+    - generic "Alternative login methods" [ref=e61]: o usar
+    - generic [ref=e62]:
+      - generic [ref=e63]:
+        - generic [ref=e64]: Dirección de correo electrónico *
+        - textbox "Dirección de correo electrónico *" [ref=e65]:
+          - /placeholder: Tu correo electrónico
+          - text: qa.nonexistent.user@example.com
+      - generic [ref=e66]:
+        - generic [ref=e67]: Contraseña *
+        - generic [ref=e69]:
+          - textbox "Contraseña *" [ref=e70]:
+            - /placeholder: Tu contraseña
+            - text: WrongPass123!
+          - button [active] [ref=e72] [cursor=pointer]
+      - button "Login" [ref=e77] [cursor=pointer]: Iniciar sesión
+    - paragraph [ref=e79]:
+      - text: ¿Aún no tienes una cuenta?
+      - link "Register your account" [ref=e80] [cursor=pointer]:
+        - /url: /auth/register
+        - text: Registra tu cuenta
+      - link "Forgot your Password?" [ref=e81] [cursor=pointer]:
+        - /url: /auth/forgot-password
+        - text: ¿Olvidaste tu contraseña?
+    - generic [ref=e121]: Invalid email or password
+  - contentinfo [ref=e83]:
+    - generic [ref=e85]:
+      - generic [ref=e86]: Learn & Explore
+      - generic [ref=e87]:
+        - link "Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more" [ref=e89] [cursor=pointer]:
+          - /url: https://onlinecourses.testsmith.io
+          - generic [ref=e92]:
+            - generic [ref=e93]: Learn Test Automation
+            - text: Hands-on courses for Playwright, Robot Framework, APIs and more
+        - link "API Spector Open-source API testing, mocking and contract testing" [ref=e95] [cursor=pointer]:
+          - /url: https://api-spector.dev
+          - generic [ref=e98]:
+            - generic [ref=e99]: API Spector
+            - text: Open-source API testing, mocking and contract testing
+        - link "GitHub Source code, issues and contributions" [ref=e101] [cursor=pointer]:
+          - /url: https://github.com/testsmith-io/practice-software-testing
+          - generic [ref=e104]:
+            - generic [ref=e105]: GitHub
+            - text: Source code, issues and contributions
+    - generic [ref=e106]:
+      - generic [ref=e107]:
+        - text: Esta es una aplicación DEMO, utilizada para propósitos de formación en pruebas de software. |
+        - link "Privacy Policy" [ref=e108] [cursor=pointer]:
+          - /url: /privacy
+        - text: "| Banner photo by"
+        - link "Barn Images" [ref=e109] [cursor=pointer]:
+          - /url: https://unsplash.com/@barnimages
+        - text: "on"
+        - link "Unsplash" [ref=e110] [cursor=pointer]:
+          - /url: https://unsplash.com/photos/t5YUoHW6zRo
+        - text: .
+      - generic [ref=e111]: v2.5 | Built 2026-11-26 | Angular 20.0.5
+  - button "Open chat" [ref=e113] [cursor=pointer]
+  - button "Show live shop activity" [ref=e12] [cursor=pointer]

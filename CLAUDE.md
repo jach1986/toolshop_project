@@ -10,8 +10,10 @@ This project is growing. Items marked *(planned)* do not exist yet but are expec
 
 **Existing**
 - tests/ → Playwright specs
+- fixtures/ → custom Playwright fixtures (`testFixtures.ts` exports `test` and `expect`; specs that need fixtures import them from there)
 - test_cases/ → test case documents (not code)
 - playwright.config.ts → Playwright configuration
+- tsconfig.json → TypeScript configuration (includes every `.ts` file and the Node types)
 - .github/ → CI workflows
 - .claude/skills/testcasedesigner/ → skill that designs test cases
 - .claude/skills/qatechlead/ → skill that runs code reviews
@@ -23,7 +25,6 @@ This project is growing. Items marked *(planned)* do not exist yet but are expec
 
 **Planned**
 - pages/ → Page Objects, one class per page, named `<Name>Page.ts` *(planned)*
-- fixtures/ → custom Playwright fixtures *(planned)*
 - utils/ and data/ → helpers and test data *(planned)*
 - tests/setup/ → setup project that saves `storageState` *(planned)*
 - .env.example → environment variable names, no values *(planned)*
