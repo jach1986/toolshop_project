@@ -22,8 +22,7 @@ test('TC-001: New user can register and then log in', async ({ page, uniqueEmail
     });
 
     await test.step('Step 2: Log in with the registered user', async () => {
-        await loginTest.getLoginPage(urlLogin);
-        await changeLang.changeLanguage(languageRegisterPage);
+        await loginTest.getLoginPage(urlLogin);        
         await expect(loginTest.loginHeading).toBeVisible();
         await loginTest.login(uniqueEmail, loginPassword);
         await expect(page).toHaveURL(/\/account$/);
